@@ -1,0 +1,136 @@
+erDiagram
+    USER ||--o{ MATERIAL : submits
+    MATERIAL ||--|{ MATERIAL_REVISION : has
+    MATERIAL_REVISION ||--o{ AI_RUN : analyzed_by
+    AI_RUN ||--o{ PROPOSAL : generates
+    AI_RUN ||--o{ RULE_CHECK : records
+    PROPOSAL |o--o{ RULE_CHECK : checked_by
+    RULE_VERSION ||--o{ RULE_CHECK : applied_as
+    PROPOSAL ||--o{ CITATION : uses
+    KNOWLEDGE_VERSION ||--o{ CITATION : supports
+    PROPOSAL ||--o{ REVIEW_DECISION : reviewed_as
+    USER ||--o{ REVIEW_DECISION : decides
+    USER ||--o{ DEMAND : requests
+    MATERIAL ||--o{ TRANSFER : allocated_in
+    DEMAND ||--o{ TRANSFER : fulfilled_by
+    PROPOSAL ||--o{ TRANSFER : authorizes
+    USER ||--o{ FEEDBACK : reports
+    AI_RUN ||--o{ FEEDBACK : receives
+    USER |o--o{ AUDIT_EVENT : performs
+    USER {
+        string id PK
+        string login_name UK
+        string password_hash
+        string role
+        boolean active
+    }
+    MATERIAL {
+        string id PK
+        string owner_id FK
+        string current_revision_id
+        string stock_status
+    }
+    MATERIAL_REVISION {
+        string id PK
+        string material_id FK
+        int revision_number
+        string description_sanitized
+        string file_reference
+        string declared_condition
+        string origin_status
+        float quantity
+        string unit
+        datetime created_at
+    }
+    AI_RUN {
+        string id PK
+        string material_revision_id FK
+        string provider_model
+        string prompt_schema_version
+        string embedding_index_version
+        string status
+        string analysis_sanitized
+        datetime created_at
+    }
+    PROPOSAL {
+        string id PK
+        string ai_run_id FK
+        string title
+        string conditions
+        string concise_rationale
+        string status
+    }
+    RULE_VERSION {
+        string id PK
+        string rule_id
+        string version
+        string config_checksum
+        string approval_status
+    }
+    RULE_CHECK {
+        string id PK
+        string ai_run_id FK
+        string proposal_id FK
+        string rule_version_id FK
+        string stage
+        string decision_reason
+        datetime checked_at
+    }
+    KNOWLEDGE_VERSION {
+        string id PK
+        string document_id
+        string source_type
+        string title_origin
+        string version_checksum
+        string approval_status
+        string access_scope
+    }
+    CITATION {
+        string id PK
+        string proposal_id FK
+        string knowledge_version_id FK
+        string chunk_id
+        string page_section
+        string excerpt_snapshot
+    }
+    REVIEW_DECISION {
+        string id PK
+        string proposal_id FK
+        string reviewer_id FK
+        string reviewer_role_snapshot
+        string decision_reason
+        datetime decided_at
+    }
+    DEMAND {
+        string id PK
+        string requester_id FK
+        string purpose
+        float quantity
+        string unit
+        string status
+    }
+    TRANSFER {
+        string id PK
+        string material_id FK
+        string demand_id FK
+        string proposal_id FK
+        float quantity
+        string handover_evidence
+        string reuse_confirmation
+    }
+    FEEDBACK {
+        string id PK
+        string reporter_id FK
+        string ai_run_id FK
+        string issue_sanitized
+        string status_resolution
+    }
+    AUDIT_EVENT {
+        string id PK
+        string actor_id FK
+        string actor_role_snapshot
+        string entity_type_id
+        string action_reason
+        string correlation_id
+        datetime occurred_at
+    }

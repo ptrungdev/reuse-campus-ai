@@ -1,0 +1,17 @@
+flowchart TD
+    A[Kết quả AI và quy tắc] --> B{BLOCK bắt buộc?}
+    B -->|Có| C[Chuyển chuyên môn - không có quyền phê duyệt]
+    B -->|Không| D{Thiếu thông tin hoặc cần chuyên môn?}
+    D -->|Có| E[Yêu cầu bổ sung hoặc chuyển chuyên môn]
+    D -->|Không| F[Hàng chờ kiểm duyệt]
+    F --> G[Xem nguồn - luật - điều kiện thực tế]
+    G --> H{Quyết định của người có thẩm quyền}
+    H -->|Phê duyệt| I[Kiểm lại quyền - phiên bản - luật]
+    H -->|Từ chối| J[Ghi lý do từ chối]
+    H -->|Bổ sung| E
+    I --> K[Lưu quyết định và audit cùng giao dịch]
+    J --> K
+    E --> L[Người gửi bổ sung thành phiên bản mới]
+    L --> M[Chạy lại pipeline - không kế thừa phê duyệt cũ]
+    C --> K
+    K --> N[Thông báo trạng thái - cho phép phản hồi]

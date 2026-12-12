@@ -1,0 +1,39 @@
+sequenceDiagram
+    actor SV as Sinh viên
+    participant FE as Frontend
+    participant API as FastAPI
+    participant RULE as Rule Engine
+    participant LLM as LLM API
+    participant RAG as RAG Service
+    participant DB as SQLite và Audit
+    actor GV as Người phụ trách
+    SV->>FE: Gửi ảnh hoặc mô tả
+    FE->>API: Tạo phiên bản hồ sơ
+    API->>API: Kiểm quyền, file, riêng tư
+    API->>RULE: Kiểm đầu vào đã làm sạch
+    RULE-->>API: Quyết định và thông tin thiếu
+    alt Bị chặn hoặc cần bổ sung
+        API->>DB: Lưu trạng thái và mã luật
+        API-->>FE: Cảnh báo hoặc yêu cầu bổ sung
+    else Có thể phân tích
+        API->>LLM: Dữ liệu tối thiểu - phân tích sơ bộ
+        LLM-->>API: Dữ kiện dự kiến và unknown
+        API->>RULE: Kiểm sau phân tích
+        alt Đủ điều kiện sinh gợi ý
+            API->>RAG: Truy xuất theo vật tư và nhu cầu
+            RAG-->>API: Các đoạn nguồn được duyệt
+            API->>LLM: Sinh phương án trong ngữ cảnh
+            LLM-->>API: Kết quả có cấu trúc
+            API->>API: Kiểm schema và citation
+            API->>RULE: Kiểm từng phương án đầu ra
+            API->>DB: Lưu phiên bản, nguồn, luật và audit
+            API-->>FE: Bản nháp và trạng thái
+            GV->>API: Duyệt hoặc từ chối kèm lý do
+            API->>API: Kiểm quyền, luật và phiên bản hiện tại
+            API->>DB: Lưu quyết định và audit cùng giao dịch
+            API-->>FE: Quyết định con người
+        else Rủi ro hoặc thiếu căn cứ
+            API->>DB: Lưu BLOCK hoặc NEEDS_INFO
+            API-->>FE: Dừng và chuyển người phụ trách
+        end
+    end

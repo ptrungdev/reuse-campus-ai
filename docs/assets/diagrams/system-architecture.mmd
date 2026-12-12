@@ -1,0 +1,28 @@
+flowchart TB
+    U[Sinh viên - người phụ trách - quản trị viên] --> FE[Frontend Application - React]
+    FE --> API[FastAPI Backend - xác thực và phân quyền]
+    subgraph MONO[Một Backend Application trên localhost]
+        API --> MM[Material Management]
+        API --> HR[Human Review Service]
+        API --> KM[Knowledge Management]
+        API --> RM[Responsible AI Monitoring]
+        MM --> AI[AI Recommendation Service]
+        AI --> RAG[RAG Service - LangChain]
+        AI --> RE[Rule Engine - Python]
+        AI --> HR
+        MM --> AL[Audit Log]
+        HR --> AL
+        KM --> AL
+        RE --> AL
+    end
+    MM --> DB[(SQLite Database)]
+    HR --> DB
+    AL --> DB
+    RM --> DB
+    KM --> DB
+    RAG --> CV[(ChromaDB Vector Store local)]
+    KM --> CV
+    MM --> LF[Local File Storage]
+    KM --> LF
+    AI --> LLM[LLM API bên ngoài]
+    RAG --> EMB[Embedding API hoặc model local]

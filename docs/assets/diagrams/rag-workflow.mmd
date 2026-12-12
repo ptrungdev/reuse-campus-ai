@@ -1,0 +1,13 @@
+flowchart LR
+    A[Thu thập PDF - Markdown - TXT - JSON] --> B[Kiểm xuất xứ - quyền dùng - duyệt nội dung]
+    B --> C[Làm sạch và loại dữ liệu nhạy cảm]
+    C --> D[Chia nhỏ văn bản theo mục và trang]
+    D --> E[Embedding - biểu diễn bằng vector]
+    E --> F[(ChromaDB local)]
+    Q[Đặc điểm vật tư và nhu cầu hợp lệ] --> Q1[Embedding truy vấn]
+    Q1 --> R[Retrieval và lọc metadata]
+    F --> R
+    R --> S[Kiểm độ phù hợp và quyền xem]
+    S --> T[Ngữ cảnh có ID nguồn cho LLM]
+    T --> U[Sinh câu trả lời có tham khảo]
+    U --> V[Đối chiếu citation và Rule Engine]

@@ -1,0 +1,14 @@
+flowchart LR
+    E1[Người gửi vật tư] -->|Ảnh và mô tả| P1[Tiếp nhận và kiểm riêng tư]
+    P1 -->|File local có quyền truy cập| D1[(Kho file)]
+    P1 -->|Dữ liệu đã làm sạch| P2[Điều phối AI và quy tắc]
+    P2 -->|Nội dung tối thiểu| E2[LLM API]
+    E2 -->|Phân tích và bản nháp| P2
+    D2[(Nguồn đã duyệt và vector)] -->|Đoạn nguồn cùng metadata| P2
+    P2 -->|Kết quả - nguồn - luật| D3[(SQLite)]
+    D3 -->|Hồ sơ theo quyền| P3[Kiểm duyệt]
+    E3[Người có thẩm quyền] -->|Quyết định và lý do| P3
+    P3 -->|Quyết định có phiên bản| D3
+    P2 -->|Sự kiện đã lọc dữ liệu| D4[(Audit trong SQLite)]
+    P3 -->|Người - thời gian - lý do| D4
+    D3 -->|Trạng thái và lý do được phép xem| E1

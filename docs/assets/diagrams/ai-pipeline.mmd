@@ -1,0 +1,20 @@
+flowchart TD
+    A[1. Người dùng tải ảnh hoặc mô tả] --> B[2. Backend nhận và kiểm quyền]
+    B --> C[3. Kiểm file - riêng tư - luật dữ kiện đầu vào]
+    C --> C1{Cho phép gọi API?}
+    C1 -->|Không| STOP[Dừng - chặn hoặc yêu cầu bổ sung]
+    C1 -->|Có| D[4. LLM phân tích sơ bộ]
+    D --> E[5. Rule Engine kiểm rủi ro sau phân tích]
+    E --> F{6. Nghiêm trọng hoặc thiếu dữ liệu?}
+    F -->|Có| STOP
+    STOP --> EXP[Chuyển người phụ trách hoặc chuyên môn]
+    F -->|Không| G[7. RAG truy xuất nguồn đã duyệt]
+    G --> G1{Có căn cứ phù hợp?}
+    G1 -->|Không| STOP
+    G1 -->|Có| H[8. LLM sinh phương án và lý do có nguồn]
+    H --> I[9. Kiểm schema - nội dung - citation]
+    I --> J[10. Rule Engine kiểm từng phương án]
+    J --> K[11. Lưu kết quả và nguồn tham khảo]
+    K --> L[12. Người phụ trách kiểm duyệt]
+    L --> M[13. Hiển thị kết quả đúng trạng thái]
+    M --> N[14. Phản hồi và lịch sử quyết định]

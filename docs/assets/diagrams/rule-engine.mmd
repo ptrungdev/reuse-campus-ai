@@ -1,0 +1,15 @@
+flowchart TD
+    A[Dữ kiện đầu vào hoặc kết quả AI] --> B[Chuẩn hóa và giữ nguồn gốc dữ kiện]
+    B --> C[Kiểm trường thiếu và mâu thuẫn]
+    C --> D[Áp dụng tất cả quy tắc có phiên bản]
+    D --> E{Có luật BLOCK?}
+    E -->|Có| X[BLOCK - ẩn hướng dẫn thực hiện - chuyển chuyên môn]
+    E -->|Không| F{Thiếu dữ kiện bắt buộc?}
+    F -->|Có| Y[NEEDS_INFO - dừng để bổ sung]
+    F -->|Không| G{Cần chuyên môn xác nhận?}
+    G -->|Có| Z[SPECIALIST_REVIEW - chưa được thực hiện]
+    G -->|Không| H[NO_BLOCK_FOUND - tiếp tục luồng chờ duyệt]
+    X --> LOG[Lưu mã luật - phiên bản - lý do - dữ kiện đã lọc]
+    Y --> LOG
+    Z --> LOG
+    H --> LOG

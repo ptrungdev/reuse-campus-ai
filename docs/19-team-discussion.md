@@ -53,10 +53,10 @@
 | D-13 | Stack và năng lực | React/FastAPI/SQLite/Chroma local; phiên bản tương thích | Pending Discussion | — |
 | D-14 | Thời gian và lộ trình | Chốt mốc theo lịch môn học; Phase 5/6 chỉ sau thống nhất | Pending Discussion | — |
 | D-15 | Tác động môi trường | Chỉ số xác nhận dùng lại, đơn vị, phương pháp; chưa CO₂ | Pending Discussion | — |
-| D-16 | Quyền phát hành repository/tài liệu | Người dùng yêu cầu commit/push ngày 2026-12-12; đích private `ptrungdev/reuse-campus-ai`. Giấy phép, quyền nguồn/ảnh và việc công khai vẫn cần thống nhất | Pending Discussion | Yêu cầu commit/push chỉ xác nhận thao tác Git, không thay xác nhận tập thể |
+| D-16 | Quyền phát hành repository/tài liệu | Người dùng yêu cầu commit/push và chuyển public ngày 2026-12-12 tại `ptrungdev/reuse-campus-ai`. Giấy phép và quyền nguồn/ảnh vẫn cần thống nhất | Pending Discussion | Công khai repository theo yêu cầu người dùng không thay xác nhận tập thể về đề xuất và giấy phép |
 
 ## Cách ghi nhận quyết định sau này
 
 Mỗi quyết định gồm bối cảnh, phương án, lý do, tác động phạm vi/an toàn/chi phí, cách nhóm xác nhận và ngày. Chỉ chuyển sang Accepted, Rejected hoặc Deferred khi có bằng chứng thảo luận thực tế; ngày/tên người xác nhận để trống đến lúc đó. Giữ lịch sử quyết định bị thay thế. Quyết định về giao việc thuộc Phase 5, không tự tạo bảng phân công trong hồ sơ đề xuất.
 
-Góp ý qua [CONTRIBUTING](../CONTRIBUTING.md) và mẫu Issue/PR. Theo yêu cầu commit/push ngày 2026-12-12, đích lưu hồ sơ là repository private `ptrungdev/reuse-campus-ai`; thao tác Git không đồng nghĩa nhóm đã duyệt đề xuất hoặc cho phép công khai tài liệu.
+Góp ý qua [CONTRIBUTING](../CONTRIBUTING.md) và mẫu Issue/PR. Repository [ptrungdev/reuse-campus-ai](https://github.com/ptrungdev/reuse-campus-ai) đã được commit/push và chuyển public theo yêu cầu người dùng ngày 2026-12-12. Việc công khai không đồng nghĩa nhóm đã duyệt phạm vi, công nghệ hoặc giấy phép; các quyết định chưa xác nhận vẫn là Pending Discussion.

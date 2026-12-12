@@ -2,7 +2,7 @@
 
 ## 2026-12-12 — Đưa hồ sơ lên GitHub theo yêu cầu
 
-- Chuẩn bị commit đầu tiên và push nhánh `main` lên repository private `ptrungdev/reuse-campus-ai` theo yêu cầu của người dùng.
+- Commit và push nhánh `main` lên `ptrungdev/reuse-campus-ai`; chuyển repository sang public theo yêu cầu tiếp theo của người dùng.
 - Phạm vi, công nghệ, giấy phép và các quyết định nhóm chưa xác nhận vẫn là Pending Discussion.
 
 ## 0.1.0-draft — 2026-12-11

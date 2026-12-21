@@ -8,7 +8,7 @@ Xếp hạng theo tiêu chí nhu cầu và thuộc tính vật tư. Với cùng 
 
 ## Độ tin cậy và an toàn
 
-Chỉ đưa vật tư đã duyệt và đủ điều kiện vào danh sách phù hợp. Thuộc tính chưa biết có nhãn cần xác nhận. Kiểm tra lại tình trạng và số lượng trước khi chấp nhận yêu cầu. Bằng chứng gồm Precision@3, ca thiếu kích thước, mô tả sai chính tả và vật tư vừa được cho mượn.
+Chỉ đưa vật tư đã duyệt và đủ điều kiện vào danh sách phù hợp. Thiếu số lượng và thuộc tính chưa biết có nhãn riêng, nằm ngoài Top 3. Bằng chứng đánh giá phân biệt ca thiếu số lượng ngay lúc tìm với ca giảm tồn sau khi gợi ý. Kiểm tra lại tình trạng và số lượng trước khi chấp nhận yêu cầu. Bằng chứng gồm Precision@3, ca thiếu kích thước, mô tả sai chính tả và vật tư vừa được cho mượn.
 
 ## Quyền riêng tư và bảo mật
 

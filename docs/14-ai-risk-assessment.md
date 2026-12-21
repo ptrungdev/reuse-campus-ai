@@ -1,7 +1,7 @@
 # 14. Rủi ro và kiểm soát dự kiến
 
 - **Hiểu sai nhu cầu.** Kiểm schema, đơn vị, cho sửa tiêu chí và hỏi lại khi thiếu.
-- **Coi dữ kiện thiếu là phù hợp.** Tách ứng viên cần xác nhận khỏi Top 3 phù hợp.
+- **Coi dữ kiện thiếu là phù hợp.** Tách hồ sơ thiếu số lượng hoặc thiếu thuộc tính bắt buộc khỏi Top 3 và hiện lý do tương ứng.
 - **Gợi ý vật tư hết, hỏng hoặc chưa duyệt.** Lọc ở backend và kiểm lại khi cán bộ xử lý yêu cầu.
 - **Thiên lệch theo đơn vị.** Bỏ tên hoặc khoa khỏi điểm ghép, kiểm cặp tương đương và báo riêng chênh lệch nguồn cung.
 - **Lộ dữ liệu hoặc chỉ dẫn ngoài phạm vi.** Giảm dữ liệu gửi API, kiểm quyền, giới hạn đầu ra LLM theo schema và giữ quyết định ở backend.

@@ -1,5 +1,10 @@
 # Lịch sử thay đổi
 
+## Bổ sung kịch bản ghép nhu cầu
+
+- Tách hồ sơ thiếu số lượng và hồ sơ cần xác nhận khỏi Top 3.
+- Bổ sung ca bàn đăng ký, hộp đựng dụng cụ, poster và ghế. Đồng bộ quy tắc, UI và cách đo Precision@3.
+
 ## 2026-12-21 — Đổi trọng tâm MVP sang ghép nhu cầu
 
 - Đặt F10 làm luồng chính. Xếp hạng tối đa ba hồ sơ vật tư đã duyệt, hiện lý do và thuộc tính cần xác nhận.

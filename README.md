@@ -12,11 +12,11 @@ Cán bộ lớp và giảng viên có thể cần bàn ghế, hộp đựng ho�
 
 1. Cán bộ được giao quyền ghi nhận và duyệt hồ sơ vật tư vào danh mục.
 2. Người dùng nhập nhu cầu thực tế bằng tiếng Việt. LLM trích loại vật tư, mục đích, số lượng, thời gian và điều kiện như kích thước tối thiểu.
-3. Backend lọc và xếp hạng **tối đa 3 vật tư cụ thể từ danh mục đã duyệt**. Mỗi kết quả có lý do và thuộc tính cần xác nhận. Nếu có ít ứng viên, trả ít hơn ba.
+3. Backend lọc và xếp hạng **tối đa 3 vật tư cụ thể từ danh mục đã duyệt**. Mỗi kết quả có lý do dựa trên danh mục. Hiện riêng các hồ sơ thiếu số lượng hoặc còn thuộc tính cần xác nhận. Nếu chỉ có một hoặc hai ứng viên đáp ứng đầy đủ, trả đúng số đó.
 4. Người dùng chọn một ứng viên và gửi yêu cầu. Cán bộ kiểm tra tình trạng, quyền bàn giao và số lượng còn sẵn rồi chấp nhận, từ chối hoặc yêu cầu bổ sung.
 5. Ứng dụng lưu phiên bản danh mục, căn cứ xếp hạng và quyết định của cán bộ.
 
-Ví dụ, lớp cần hai bàn dài ít nhất 120 cm. Một lô có hai bàn 140 cm đã xác nhận có thể đứng đầu. Lô chưa ghi chiều dài hiện riêng với nhãn **Cần xác nhận**, ngoài nhóm đã xác nhận phù hợp.
+Ví dụ, lớp cần hai bàn dài ít nhất 120 cm. Lô có hai bàn 140 cm được xếp vào **Phù hợp**. Lô chỉ còn một bàn 120 cm hiện ở **Phù hợp một phần · Thiếu 1 chiếc**. Lô chưa ghi chiều dài hiện ở **Cần xác nhận kích thước**. Chỉ lô đầu tiên được tính vào Top 3.
 
 ## Responsible AI và đánh giá
 

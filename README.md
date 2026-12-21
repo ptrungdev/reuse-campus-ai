@@ -24,7 +24,9 @@ Ví dụ, lớp cần hai bàn dài ít nhất 120 cm. Một lô có hai bàn 14
 
 ## Công nghệ và phạm vi
 
-Dự kiến chạy local bằng React, FastAPI, SQLite và một LLM API. SQLite là nơi kiểm tra danh mục và tình trạng hiện tại. RAG tra tài liệu, nhận diện ảnh và ghép nhiều vật tư thành một phương án là phần mở rộng. Các mockup và sơ đồ độc lập trong thư mục assets minh họa phương án trước đây. Hồ sơ hiện hành dùng các sơ đồ nhúng trong tài liệu.
+Dự kiến chạy local bằng React, FastAPI, SQLite và một LLM API. SQLite là nơi kiểm tra danh mục và tình trạng hiện tại. RAG tra tài liệu, nhận diện ảnh và ghép nhiều vật tư thành một phương án là phần mở rộng.
+
+Xem [mockup tìm vật tư và xác nhận yêu cầu](docs/12-ui-ux-design.md#mockup-giao-diện-mới). Các sơ đồ độc lập trong thư mục assets lưu phương án trước đây.
 
 ## Tài liệu
 

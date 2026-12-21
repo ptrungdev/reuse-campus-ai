@@ -19,4 +19,22 @@ flowchart LR
 
 Ở màn hình kết quả, mỗi thẻ hiển thị mã vật tư, số lượng, tình trạng, thuộc tính đáp ứng và thông tin cần xác nhận. Ví dụ, với yêu cầu hai bàn dài tối thiểu 120 cm, thẻ phù hợp ghi **Bàn gấp 140 cm · Còn 2 chiếc**. Hồ sơ chưa có chiều dài hiện trong mục **Cần xác nhận**, kèm trường cần bổ sung. Sau khi gửi, màn hình theo dõi hiện trạng thái chờ cán bộ xử lý và quyết định khi có.
 
-Giữ nhãn chữ, điều hướng bàn phím và bố cục thích ứng. Các ảnh trong [thư mục asset UI](assets/ui/asset-notes.md) là mockup lịch sử từ phương án phân tích ảnh vật tư. [Demo hiện hành](16-demo-scenarios.md).
+Giữ nhãn chữ, điều hướng bàn phím và bố cục thích ứng. [Demo hiện hành](16-demo-scenarios.md).
+
+## Mockup giao diện mới
+
+Hai màn hình dưới đây dùng dữ liệu giả lập để minh họa một yêu cầu mượn hai bàn cho buổi đăng ký.
+
+### Tìm vật tư
+
+Hệ thống tìm được hai lựa chọn đáp ứng kích thước và số lượng. Hồ sơ chưa có kích thước nằm riêng ở mục **Cần xác nhận**.
+
+![Màn hình tìm vật tư có hai lựa chọn phù hợp và một hồ sơ cần xác nhận kích thước](assets/ui/material-matching-mvp.png)
+
+### Cán bộ xác nhận yêu cầu
+
+Sau khi người dùng chọn bàn gấp 140 cm, một chiếc đã được cho mượn. Màn hình báo thiếu một chiếc, vô hiệu hóa nút **Chấp nhận** và cho cán bộ ghi lý do xử lý.
+
+![Màn hình xác nhận yêu cầu báo thiếu một bàn và vô hiệu hóa nút Chấp nhận](assets/ui/request-review-mvp.png)
+
+[Nguồn và prompt tạo ảnh](assets/ui/asset-notes.md).

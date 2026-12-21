@@ -51,12 +51,12 @@
 | D-11 | Bộ test và Responsible AI | Chốt số mẫu, cách chấm cặp ghép, Precision@3 và tiêu chí học phần | Pending Discussion | — |
 | D-12 | Ngân sách/quota API | Tính sau pilot, giới hạn gọi/retry/token | Pending Discussion | — |
 | D-13 | Stack và năng lực | React/FastAPI/SQLite local và một LLM API; Chroma nếu mở rộng RAG | Pending Discussion | — |
-| D-14 | Thời gian và lộ trình | Chốt mốc theo lịch môn học; Phase 5/6 chỉ sau thống nhất | Pending Discussion | — |
+| D-14 | Thời gian và lộ trình | Chốt mốc theo lịch môn học; phân công sau khi thống nhất phạm vi và công nghệ | Pending Discussion | — |
 | D-15 | Tác động môi trường | Chỉ số xác nhận dùng lại, đơn vị, phương pháp; chưa CO₂ | Pending Discussion | — |
 | D-16 | Quyền phát hành repository/tài liệu | Người dùng yêu cầu commit/push và chuyển public ngày 2026-12-12 tại `ptrungdev/reuse-campus-ai`. Giấy phép và quyền nguồn/ảnh vẫn cần thống nhất | Pending Discussion | Công khai repository theo yêu cầu người dùng không thay xác nhận tập thể về đề xuất và giấy phép |
 
 ## Cách ghi nhận quyết định sau này
 
-Mỗi quyết định gồm bối cảnh, phương án, lý do, tác động phạm vi/an toàn/chi phí, cách nhóm xác nhận và ngày. Chỉ chuyển sang Accepted, Rejected hoặc Deferred khi có bằng chứng thảo luận thực tế; ngày/tên người xác nhận để trống đến lúc đó. Giữ lịch sử quyết định bị thay thế. Quyết định về giao việc thuộc Phase 5, không tự tạo bảng phân công trong hồ sơ đề xuất.
+Mỗi quyết định gồm bối cảnh, phương án, lý do, tác động phạm vi/an toàn/chi phí, cách nhóm xác nhận và ngày. Chỉ chuyển sang Accepted, Rejected hoặc Deferred khi có bằng chứng thảo luận thực tế; ngày/tên người xác nhận để trống đến lúc đó. Giữ lịch sử quyết định bị thay thế. Nhóm sẽ xác nhận phân công sau khi chốt phạm vi và công nghệ.
 
 Góp ý qua [CONTRIBUTING](../CONTRIBUTING.md) và mẫu Issue/PR. Repository [ptrungdev/reuse-campus-ai](https://github.com/ptrungdev/reuse-campus-ai) đã được commit/push và chuyển public theo yêu cầu người dùng ngày 2026-12-12. Việc công khai không đồng nghĩa nhóm đã duyệt phạm vi, công nghệ hoặc giấy phép; các quyết định chưa xác nhận vẫn là Pending Discussion.

@@ -1,6 +1,6 @@
 # Đóng góp cho hồ sơ đề xuất
 
-**Draft – Pending Discussion.** Mục tiêu hiện tại là thống nhất bài toán, phạm vi, tiêu chí Responsible AI và công nghệ; chưa triển khai nghiệp vụ hoặc phân công người.
+**Draft – Pending Discussion.** Mục tiêu hiện tại là thống nhất cách ghép nhu cầu với tối đa ba vật tư đã duyệt, tiêu chí Responsible AI và quy trình cán bộ xác nhận trước bàn giao. Nhóm sẽ phân công sau khi chốt phạm vi.
 
 1. Đọc [README](README.md), [phạm vi](docs/03-project-scope.md) và [bảng thảo luận](docs/19-team-discussion.md).
 2. Tạo Issue theo mẫu **Đề xuất chức năng**, **Góp ý nhóm** hoặc **Báo cáo rủi ro**; nêu vấn đề, lý do, phương án và ưu tiên.

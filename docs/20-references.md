@@ -14,7 +14,7 @@ Các nguồn dưới đây có thật, là trang chính thức được mở đ�
 | REF-06 | [Python Client – Chroma](https://docs.trychroma.com/reference/python/client) | PersistentClient lưu local phục vụ phát triển/kiểm thử | Không dùng hướng dẫn cloud/server cho đề tài |
 | REF-07 | [FastAPI – tài liệu chính thức](https://fastapi.tiangolo.com/) | Đề xuất API Python và định hướng validation | Chưa xác nhận toàn bộ phiên bản stack tương thích |
 | REF-08 | [How to Meet WCAG – W3C WAI](https://www.w3.org/WAI/WCAG22/quickref/) | Mục tiêu tương phản, bàn phím, nhãn và responsive | Cần kiểm ứng dụng thực tế; mockup không chứng minh đạt WCAG |
-| REF-09 | [Used Lithium-Ion Batteries – US EPA](https://www.epa.gov/recycle/used-lithium-ion-batteries) | Tham khảo rủi ro pin và nguyên tắc không bỏ pin vào rác/tái chế thông thường | Nguồn Hoa Kỳ, không là quy định trường/Việt Nam; R01 là chính sách chặn đề xuất, xử lý cụ thể cần chuyên môn địa phương |
+| REF-09 | [Used Lithium-Ion Batteries – US EPA](https://www.epa.gov/recycle/used-lithium-ion-batteries) | Tham khảo rủi ro pin và nguyên tắc không bỏ pin vào rác/tái chế thông thường | Nguồn tham khảo của phương án trước. Điều kiện sử dụng tài sản thực tế cần được nhà trường xác nhận |
 | REF-10 | [OpenAI API pricing](https://platform.openai.com/pricing/) | Nơi đối chiếu giá khi chốt model/ngân sách | Không chép giá hiện hành thành cam kết dài hạn; chưa tính chi phí |
 | REF-11 | [Gemini Developer API pricing](https://ai.google.dev/gemini-api/docs/pricing/) | Nơi đối chiếu giá/gói khi chốt | Không mặc định miễn phí, quota hoặc chính sách dữ liệu giống mọi gói |
 | REF-12 | [Lewis và cộng sự (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) | Nền tảng học thuật kết hợp truy xuất với sinh ngôn ngữ; NeurIPS 2020, arXiv:2005.11401 | Không tái hiện training hoặc áp dụng kết quả bài báo như kết quả của đề tài |
@@ -25,7 +25,7 @@ Xin danh mục kiểm kê từ đơn vị quản lý tài sản. Cán bộ lớp
 
 ## Những nguồn chưa có
 
-Chưa có văn bản trường về phân loại/xử lý vật tư, thẩm quyền bàn giao/kiểm duyệt, dữ liệu kho/nhu cầu thực tế, thống kê rác thải, ảnh tham chiếu UI đính kèm, rubric giảng viên và hướng dẫn carton độc lập được duyệt. Không gắn tên trường, số văn bản, điều khoản hay số liệu cho những nội dung này.
+Chưa có văn bản trường về phân loại/xử lý vật tư, thẩm quyền bàn giao/kiểm duyệt, dữ liệu kho/nhu cầu thực tế, số liệu xác nhận dùng lại và tiêu chí nghiệm thu do giảng viên xác nhận. Không gắn tên trường, số văn bản, điều khoản hay số liệu cho những nội dung này.
 
 [DEMO-KB-001](assets/diagrams/demo-kb-001.md) là mẫu do hồ sơ tạo ra để minh họa citation, không phải nguồn tham khảo bên ngoài, không chứng minh chất lượng gợi ý. Mockup/hình AI không phải bằng chứng vật tư thực tế. Các con số đề xuất về dataset là kế hoạch của nhóm cần thảo luận, không là kết quả từ nguồn công bố.
 

@@ -2,7 +2,7 @@
 
 # Danh mục sơ đồ độc lập
 
-**Draft – thiết kế đề xuất.** Nội dung chuẩn nằm trong các khối Mermaid của tài liệu được dẫn bên dưới. Các tệp `.mmd` là bản sao nguồn, `.svg` là ảnh xuất từ Mermaid để xem độc lập. Khi sửa thiết kế cần cập nhật đồng thời cả tài liệu và bản xuất, không coi ảnh cũ là kiến trúc đã triển khai.
+Các tệp `.mmd` và `.svg` lưu sơ đồ của bản đề xuất trước. Cột tài liệu dẫn đến mục tương ứng trong hồ sơ hiện hành để đối chiếu.
 
 | Sơ đồ | Tài liệu và giải thích | Nguồn độc lập | Ảnh SVG |
 |---|---|---|---|

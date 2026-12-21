@@ -1,3 +1,5 @@
+> **Biên bản lịch sử.** Nội dung bên dưới chỉ ghi nhận lần rà soát hồ sơ ngày 2026-12-11. Hướng MVP hiện hành nằm trong [README](../README.md).
+
 # Biên bản kiểm tra hồ sơ đề xuất
 
 **Ngày kiểm tra: 2026-12-11. Phạm vi: tài liệu và asset Phase 1.** Đây là kết quả kiểm tra cấu trúc tài liệu, không phải kết quả thực nghiệm AI hoặc kiểm thử ứng dụng nghiệp vụ.

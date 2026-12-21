@@ -19,6 +19,10 @@ Các nguồn dưới đây có thật, là trang chính thức được mở đ�
 | REF-11 | [Gemini Developer API pricing](https://ai.google.dev/gemini-api/docs/pricing/) | Nơi đối chiếu giá/gói khi chốt | Không mặc định miễn phí, quota hoặc chính sách dữ liệu giống mọi gói |
 | REF-12 | [Lewis và cộng sự (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) | Nền tảng học thuật kết hợp truy xuất với sinh ngôn ngữ; NeurIPS 2020, arXiv:2005.11401 | Không tái hiện training hoặc áp dụng kết quả bài báo như kết quả của đề tài |
 
+## Nguồn dữ liệu cần thu thập cho MVP
+
+Xin danh mục kiểm kê từ đơn vị quản lý tài sản. Cán bộ lớp và giảng viên cung cấp nhu cầu thực tế hoặc thông tin vật tư ban đầu. Cán bộ quản lý xác nhận tình trạng, nơi lưu và quyền sử dụng hồ sơ. Chỉ dùng dữ liệu được phép hoặc bộ giả lập có nhãn demo. Các tài liệu kỹ thuật về RAG bên trên phục vụ phần mở rộng.
+
 ## Những nguồn chưa có
 
 Chưa có văn bản trường về phân loại/xử lý vật tư, thẩm quyền bàn giao/kiểm duyệt, dữ liệu kho/nhu cầu thực tế, thống kê rác thải, ảnh tham chiếu UI đính kèm, rubric giảng viên và hướng dẫn carton độc lập được duyệt. Không gắn tên trường, số văn bản, điều khoản hay số liệu cho những nội dung này.

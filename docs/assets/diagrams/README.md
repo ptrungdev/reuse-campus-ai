@@ -1,3 +1,5 @@
+> **Sơ đồ lịch sử.** Các sơ đồ độc lập trong thư mục này mô tả hướng phân tích vật tư theo ảnh của bản đề xuất trước. Xem [kiến trúc hiện hành](../../06-system-architecture.md) cho luồng ghép nhu cầu Top 3.
+
 # Danh mục sơ đồ độc lập
 
 **Draft – thiết kế đề xuất.** Nội dung chuẩn nằm trong các khối Mermaid của tài liệu được dẫn bên dưới. Các tệp `.mmd` là bản sao nguồn, `.svg` là ảnh xuất từ Mermaid để xem độc lập. Khi sửa thiết kế cần cập nhật đồng thời cả tài liệu và bản xuất, không coi ảnh cũ là kiến trúc đã triển khai.

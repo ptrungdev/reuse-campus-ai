@@ -1,3 +1,5 @@
+> **Mockup lịch sử.** Các hình trong thư mục này minh họa bản đề xuất trước. Xem [giao diện MVP hiện hành](../../12-ui-ux-design.md).
+
 # Nguồn và quy ước asset UI
 
 **Tất cả là mockup/dữ liệu minh họa, chưa triển khai và chưa có kết quả thực nghiệm.**
